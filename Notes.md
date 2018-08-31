@@ -11,3 +11,13 @@
   * https://stats.stackexchange.com/questions/114863/in-kneser-ney-smoothing-how-are-unseen-words-handled/291504
   * https://stats.stackexchange.com/questions/297115/zero-counts-in-kneser-ney-smoothing
   * http://smithamilli.com/blog/kneser-ney/
+
+
+## Information gain
+
+To select features, we can asses how useful they are. To do that we can calculate information gain:
+![](https://raw.githubusercontent.com/mrzasa/classic-nlp-course/master/images/information-gain-def.png)
+it has 3 main components:
+* positive one (yes, the one with minus - log(P) is negative, because P < 1 that is maximal when P(c) is 0.5 - it depends on class probability and it's the same for each feature (w)
+* two negative ones - first one depending on probability of class when feature is present and another one - probability of a feature when a class is not present. Abs of those components are maximal (so the knowledge gain is minimal) when probabilities are equally distributed amongst classes - in this case the feature gives us little (no?) information.
+![](https://raw.githubusercontent.com/mrzasa/classic-nlp-course/master/images/information-gain.png)
